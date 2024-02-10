@@ -5,13 +5,11 @@
 Maze Master is a third-person 3D game developed by Matan Maron as his debut project using the Unity 3D game engine. Inspired by classic games like "Doom," Maze Master incorporates elements of horror, dark environments, and challenging puzzles. Players must navigate through a labyrinthine maze, avoiding zombies, traps and collecting keys to unlock the final door and escape.
 
 
-**Gameplay**
-
+# **Gameplay**
 In Maze Master, players find themselves trapped in a dark and foreboding maze filled with twists, turns, and deadly traps. The objective is to explore the maze, locate all the keys scattered throughout the environment, and unlock the final door to escape to safety. Along the way, players must navigate carefully, avoiding zombies, obstacles, and lurking dangers.
 
 
-**Features**
-
+# **Features**
 Third-Person Perspective: Players experience the game from a third-person perspective, immersing themselves in the eerie atmosphere of the maze.
 Puzzle Elements: The maze is filled with challenging puzzles and obstacles that require strategy to overcome.
 Horror Atmosphere: Dark and atmospheric environments, accompanied by eerie sound effects and ominous music, create a sense of tension and suspense.
