@@ -2,7 +2,7 @@
 https://matanmaron.itch.io/maze-master
 
 # **Maze Master**
-![image](https://github.com/matanmaron/MazeMaster/assets/38442407/15b9e447-03f4-4a57-999d-19f2728899ef)
+![image](https://github.com/matanmaron/MazeMaster/blob/master/Assets/mazemaster.jpg)](https://youtu.be/BG-YgmP_owg)
 
 Maze Master is a third-person 3D game developed by Matan Maron as his debut project using the Unity 3D game engine. Inspired by classic games like "Doom," Maze Master incorporates elements of horror, dark environments, and challenging puzzles. Players must navigate through a labyrinthine maze, avoiding zombies, traps and collecting keys to unlock the final door and escape.
 
