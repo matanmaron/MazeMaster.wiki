@@ -28,7 +28,6 @@ Maze Master serves as a promising debut project for Matan Maron, showcasing his 
 
 # **References**
 Maron, Matan. (2019). "Maze Master." | 
-https://matanmaron.itch.io/maze-master | 
 https://matanmaron.wixsite.com/home
 
 # **Category**
